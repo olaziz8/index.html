@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ola Abdelaziz Hendawy - CV</title>
+
+    <style>
+
+        * {
+
+            box-sizing: border-box;
+
+            margin: 0;
+
+            padding: 0;
+
+        }
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background-color: #ffffff;
+
+            color: #333;
+
+            padding: 40px 20px;
+
+        }
+
+        .container {
+
+            max-width: 850px;
+
+            margin: auto;
+
+        }
+
+        /* Header */
+
+        header {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            border-bottom: 2px solid #333;
+
+            padding-bottom: 20px;
+
+            margin-bottom: 25px;
+
+        }
+
+        .header-left h1 {
+
+            font-family: Georgia, serif;
+
+            font-size: 30px;
+
+            margin-bottom: 8px;
+
+        }
+
+        .subtitle {
+
+            font-size: 11px;
+
+            letter-spacing: 3px;
+
+            color: #777;
+
+            font-weight: bold;
+
+        }
+
+        .contact {
+
+            text-align: right;
+
+            font-size: 11px;
+
+            line-height: 2;
+
+            color: #666;
+
+        }
+
+        .contact a {
+
+            color: #666;
+
+            text-decoration: none;
+
+        }
+
+        /* Sections */
+
+        section {
+
+            margin-bottom: 25px;
+
+        }
+
+        .section-title {
+
+            font-size: 11px;
+
+            letter-spacing: 4px;
+
+            color: #777;
+
+            font-weight: bold;
+
+            border-bottom: 1px solid #ddd;
+
+            padding-bottom: 10px;
+
+            margin-bottom: 15px;
+
+        }
+
+        /* Objective */
+
+        .objective p {
+
+            font-size: 14px;
+
+            line-height: 1.8;
+
+            color: #444;
+
+        }
+
+        /* Education */
+
+        .education-header {
+
+            display: flex;
+
+            justify-content: space-between;
+
+            align-items: center;
+
+            margin-bottom: 8px;
+
+        }
+
+        .education-header h3 {
+
+            font-size: 15px;
+
+        }
+
+        .date {
+
+            font-size: 12px;
+
+            color: #777;
+
+        }
+
+        .education p {
+
+            font-size: 13px;
+
+            color: #666;
+
+            line-height: 1.8;
+
+        }
+
+        /* Skills */
+
+        .skills-grid {
+
+            display: grid;
+
+            grid-template-columns: 1fr 1fr;
+
+            gap: 12px;
+
+        }
+
+        .skill-card {
+
+            background-color: #f7f7f6;
+
+            padding: 18px;
+
+            border-radius: 8px;
+
+        }
+
+        .skill-card h3 {
+
+            font-size: 11px;
+
+            letter-spacing: 2px;
+
+            color: #777;
+
+            margin-bottom: 12px;
+
+        }
+
+        .skill-list {
+
+            display: flex;
+
+            flex-wrap: wrap;
+
+            gap: 7px;
+
+        }
+
+        .skill {
+
+            border: 1px solid #ddd;
+
+            border-radius: 20px;
+
+            padding: 5px 10px;
+
+            font-size: 11px;
+
+            color: #555;
+
+            background-color: white;
+
+        }
+
+        /* Interests */
+
+        .interests p {
+
+            font-size: 13px;
+
+            line-height: 1.8;
+
+            color: #444;
+
+        }
+
+        /* Languages */
+
+        .languages-list {
+
+            display: flex;
+
+            gap: 10px;
+
+            flex-wrap: wrap;
+
+        }
+
+        .language {
+
+            border: 1px solid #ddd;
+
+            border-radius: 20px;
+
+            padding: 6px 12px;
+
+            font-size: 11px;
+
+            color: #555;
+
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 600px) {
+
+            body {
+
+                padding: 20px 15px;
+
+            }
+
+            header {
+
+                flex-direction: column;
+
+                align-items: flex-start;
+
+                gap: 15px;
+
+            }
+
+            .contact {
+
+                text-align: left;
+
+            }
+
+            .header-left h1 {
+
+                font-size: 25px;
+
+            }
+
+            .skills-grid {
+
+                grid-template-columns: 1fr;
+
+            }
+
+            .education-header {
+
+                align-items: flex-start;
+
+                gap: 10px;
+
+                flex-wrap: wrap;
+
+            }
+
+        }
+
+        /* Print */
+
+        @media print {
+
+            body {
+
+                padding: 20px;
+
+            }
+
+            .container {
+
+                max-width: 100%;
+
+            }
+
+            section, .skill-card {
+
+                break-inside: avoid;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+
+        <header>
+
+            <div class="header-left">
+
+                <h1>Ola Abdelaziz Hendawy</h1>
+
+                <p class="subtitle">
+
+                    CYBERSECURITY STUDENT — INTERNSHIP APPLICANT
+
+                </p>
+
+            </div>
+
+            <div class="contact">
+
+                <p>01003878522</p>
+
+                <p>
+
+                    <a href="mailto:Olaaabdelazizhendawy222@gmail.com">
+
+                        Olaaabdelazizhendawy222@gmail.com
+
+                    </a>
+
+                </p>
+
+                <p>
+
+                    <a href="https://linkedin.com/in/ola-hendawy-2aa92b377">
+
+                        linkedin.com/in/ola-hendawy-2aa92b377
+
+                    </a>
+
+                </p>
+
+                <p>Badr City, Cairo, Egypt</p>
+
+            </div>
+
+        </header>
+
+        <!-- Objective -->
+
+        <section class="objective">
+
+            <h2 class="section-title">OBJECTIVE</h2>
+
+            <p>
+
+                Third-year Cybersecurity student at the Egyptian Russian
+
+                University with hands-on knowledge of Linux systems and
+
+                networking fundamentals. Passionate about penetration
+
+                testing, ethical hacking, and CTF challenges. Applying for
+
+                this internship to deepen practical skills in web
+
+                exploitation, cryptography, and real-world attack scenarios
+
+                under professional mentorship.
+
+            </p>
+
+        </section>
+
+        <!-- Education -->
+
+        <section class="education">
+
+            <h2 class="section-title">EDUCATION</h2>
+
+            <div class="education-header">
+
+                <h3>Egyptian Russian University (ERU)</h3>
+
+                <span class="date">2022 – Present</span>
+
+            </div>
+
+            <p>
+
+                Bachelor of Science in Cybersecurity · Level 3 (3rd Year)
+
+            </p>
+
+            <p>
+
+                Badr City, Cairo Governorate, Egypt
+
+            </p>
+
+        </section>
+
+        <!-- Technical Skills -->
+
+        <section class="skills">
+
+            <h2 class="section-title">TECHNICAL SKILLS</h2>
+
+            <div class="skills-grid">
+
+                <!-- Linux & Systems -->
+
+                <div class="skill-card">
+
+                    <h3>LINUX & SYSTEMS</h3>
+
+                    <div class="skill-list">
+
+                        <span class="skill">Linux CLI</span>
+
+                        <span class="skill">File Permissions</span>
+
+                        <span class="skill">Process Management</span>
+
+                        <span class="skill">Bash Scripting</span>
+
+                        <span class="skill">User Privileges</span>
+
+                    </div>
+
+                </div>
+
+                <!-- Networking -->
+
+                <div class="skill-card">
+
+                    <h3>NETWORKING</h3>
+
+                    <div class="skill-list">
+
+                        <span class="skill">TCP/IP</span>
+
+                        <span class="skill">OSI Model</span>
+
+                        <span class="skill">DNS / DHCP</span>
+
+                        <span class="skill">Subnetting</span>
+
+                        <span class="skill">Wireshark</span>
+
+                    </div>
+
+                </div>
+
+                <!-- Security & Pentesting -->
+
+                <div class="skill-card">
+
+                    <h3>SECURITY & PENTESTING</h3>
+
+                    <div class="skill-list">
+
+                        <span class="skill">CIA Triad</span>
+
+                        <span class="skill">Cryptography Basics</span>
+
+                        <span class="skill">Vulnerability Assessment</span>
+
+                        <span class="skill">CTF Challenges</span>
+
+                    </div>
+
+                </div>
+
+                <!-- Platforms & Tools -->
+
+                <div class="skill-card">
+
+                    <h3>PLATFORMS & TOOLS</h3>
+
+                    <div class="skill-list">
+
+                        <span class="skill">TryHackMe</span>
+
+                        <span class="skill">PicoCTF</span>
+
+                        <span class="skill">PortSwigger (Intro)</span>
+
+                        <span class="skill">Git</span>
+
+                        <span class="skill">VirtualBox</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Interests -->
+
+        <section class="interests">
+
+            <h2 class="section-title">INTERESTS</h2>
+
+            <p>
+
+                Penetration testing · Web application security ·
+
+                CTF competitions · Ethical hacking · Open-source
+
+                security tools
+
+            </p>
+
+        </section>
+
+        <!-- Languages -->
+
+        <section class="languages">
+
+            <h2 class="section-title">LANGUAGES</h2>
+
+            <div class="languages-list">
+
+                <span class="language">Arabic — Native</span>
+
+                <span class="language">English — Intermediate</span>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</body>
+
+</html>
